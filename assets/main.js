@@ -1,5 +1,5 @@
 (function(){
-var d=document.documentElement,EMAIL='j9rh1kqp@mail.grokbot.com';
+var d=document.documentElement,EMAIL='hello@vlotlabs.nl';
 function setLang(l,save){
   d.lang=l;d.classList.toggle('lang-en',l==='en');
   document.querySelectorAll('[data-set-lang]').forEach(function(b){b.setAttribute('aria-pressed',String(b.getAttribute('data-set-lang')===l))});

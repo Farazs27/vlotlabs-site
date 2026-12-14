@@ -14,7 +14,7 @@ Static, bilingual (NL default, EN toggle via `?lang=en` or the NL/EN switch) sit
 - KvK / BTW numbers: footer of every page + voorwaarden.html + privacy.html (`<!-- KvK ... -->`)
 - Real testimonials (only with written permission): `<!-- TESTIMONIALS -->` in index.html (#waarom)
 - Replace demo cases with real client cases once allowed
-- Contact email is j9rh1kqp@mail.grokbot.com; swap for an @vlotlabs.nl address once mail is set up
+- Contact email is hello@vlotlabs.nl; swap for an @vlotlabs.nl address once mail is set up
 
 ## Rebuild assets / screenshots
 Sources in ../site-src (og.html, icon*.html, shoot.js). `node ../site-src/shoot.js all` regenerates og.png/icons and screenshots into ../site-screens (needs puppeteer-core in ../.tools).
